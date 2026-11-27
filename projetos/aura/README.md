@@ -46,8 +46,8 @@ Chrome e Lighthouse 13.5.0, uma execução por perfil, com configurações de la
 
 ## Proveniência e escopo
 
-Fotografias sob licença Pexels, com autores e origem em /creditos. Manrope sob SIL OFL. O vídeo foi fornecido para o showcase, com pôster extraído. Confirme os direitos antes de redistribuir a mídia em outro contexto.
+Fotografias sob licença Pexels, com autores e origem em /creditos. Manrope sob SIL OFL. O vídeo foi fornecido para o showcase, com pôster extraído. Ainda preciso confirmar os direitos antes de redistribuir a mídia em outro contexto.
 
-Capturas do site publicado, sem envios externos. Dados e marcas demonstrativos. O selo flutuante Netlify foi ocultado somente nas capturas pelo agente; a medição foi feita no site publicado. Capturas de hero, vídeo, pôster e páginas completas foram omitidas por precaução quanto à origem da mídia.
+Capturas do site publicado, sem envios externos. Dados e marcas demonstrativos. O selo flutuante Netlify foi ocultado somente nas capturas; a medição foi feita no site publicado. Excluí capturas de hero, vídeo, pôster e páginas completas por precaução quanto à origem da mídia.
 
-Projeto independente de demonstração comercial, não trabalho contratado por cliente. Código-fonte privado. A auditoria foi realizada pelo agente de desenvolvimento em 26/11/2026; os testes e medições não foram reexecutados na preparação deste showcase.
+Desenvolvi este projeto como demonstração comercial independente, não como trabalho contratado por cliente. Mantenho o código-fonte privado. Os resultados correspondem à validação de 26/11/2026; não repeti os testes e medições para preparar este showcase.
