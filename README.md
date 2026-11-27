@@ -2,7 +2,7 @@
 
 # Portfólio Web — G&S Linq
 
-Projetos independentes de desenvolvimento web sob demanda, voltados a problemas comerciais: apresentação de serviços, descoberta de produtos, qualificação de contatos e preparação de pedidos. São seis demonstrações com marcas e cenários fictícios, não uma lista de clientes contratantes.
+Desenvolvi estes projetos web independentes para demonstrar soluções para necessidades comerciais: apresentação de serviços, descoberta de produtos, qualificação de contatos e preparação de pedidos. São seis demonstrações com marcas e cenários fictícios, que utilizo para apresentar possibilidades de desenvolvimento a potenciais clientes.
 
 **6 demonstrações · 5 segmentos · 5 bases Astro · 1 implementação em JavaScript nativo**
 
@@ -79,13 +79,13 @@ Apresentar um cardápio artesanal e simular a composição de um pedido.
 - Componentes e configurações reutilizáveis nas bases Astro, conteúdo desacoplado da apresentação e interfaces responsivas.
 - Interações no navegador, validação de formulários, catálogos e estados de pedido conforme o segmento.
 - Otimização de imagens, fontes locais, tratamento de movimento reduzido e testes de navegação.
-- Desenvolvimento assistido por agentes de IA, com revisão e validação técnica das entregas; não se trata de um sistema multiagente em produção.
+- Revisão técnica e validação das entregas.
 
 [Relatório consolidado de validação](docs/VALIDACAO.md)
 
 ## Escopo
 
-Os sites operam como demonstrações. Não realizam pagamentos, reservas ou pedidos reais; canais comerciais e integrações dependem de configuração ou implementação adicional. Os seis repositórios de código-fonte permanecem privados. Este repositório contém documentação e capturas selecionadas, não os códigos nem os vídeos originais. Capturas de mídia com direitos pendentes foram excluídas por precaução. A utilização comercial dos ativos deve ser verificada separadamente.
+Os sites operam como demonstrações. Não realizam pagamentos, reservas ou pedidos reais; canais comerciais e integrações dependem de configuração ou implementação adicional. Mantenho os seis repositórios de código-fonte privados. Aqui compartilho documentação e capturas selecionadas, sem distribuir os códigos nem os vídeos originais. Excluí capturas de mídia com direitos pendentes e ainda preciso confirmar as condições de utilização comercial desses ativos.
 
 ---
 
