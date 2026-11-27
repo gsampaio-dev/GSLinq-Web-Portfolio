@@ -48,6 +48,6 @@ Chrome e Lighthouse 13.5.0, uma execução por perfil, com configurações de la
 
 Fotografias comerciais geradas para demonstração. Manrope e Barlow Condensed sob SIL OFL. O vídeo-fonte foi fornecido. A referência visual de terceiros permaneceu fora do repositório, e a mídia fornecida requer conferência de direitos para outro uso.
 
-Capturas do site publicado, sem envios externos. Dados e marcas demonstrativos. Capturas de hero, vídeo, pôster e páginas completas foram omitidas por precaução quanto à origem da mídia.
+Capturas do site publicado, sem envios externos. Dados e marcas demonstrativos. Excluí capturas de hero, vídeo, pôster e páginas completas por precaução quanto à origem da mídia.
 
-Projeto independente de demonstração comercial, não trabalho contratado por cliente. Código-fonte privado. A auditoria foi realizada pelo agente de desenvolvimento em 26/11/2026; os testes e medições não foram reexecutados na preparação deste showcase.
+Desenvolvi este projeto como demonstração comercial independente, não como trabalho contratado por cliente. Mantenho o código-fonte privado. Os resultados correspondem à validação de 26/11/2026; não repeti os testes e medições para preparar este showcase.
