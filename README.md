@@ -1,6 +1,6 @@
-<p align="center"><img src="assets/banner.svg" alt="G&S Linq — Portfólio de soluções web comerciais" width="100%"></p>
+<p align="center"><img src="assets/banner.svg" alt="Portfólio Web — Soluções web comerciais" width="100%"></p>
 
-# Portfólio Web — G&S Linq
+# Portfólio Web
 
 Desenvolvi estes projetos web independentes para demonstrar soluções para necessidades comerciais: apresentação de serviços, descoberta de produtos, qualificação de contatos e preparação de pedidos. São seis demonstrações com marcas e cenários fictícios, que utilizo para apresentar possibilidades de desenvolvimento a potenciais clientes.
 
@@ -12,10 +12,10 @@ Desenvolvi estes projetos web independentes para demonstrar soluções para nece
 
 Organizar tratamentos e orientar o visitante até a solicitação de avaliação.
 
-<table><tr><td width="73%"><a href="projetos/aveola/README.md"><img src="projetos/aveola/assets/desktop.png" width="100%" alt="Avéola Odontologia — Página inicial desktop"></a></td><td width="27%"><a href="projetos/aveola/README.md"><img src="projetos/aveola/assets/mobile.png" width="100%" alt="Avéola Odontologia — Página inicial mobile"></a></td></tr></table>
+<table><tr><td width="73%"><a href="projetos/aveola/README.md"><img src="projetos/aveola/assets/desktop.png" width="100%" alt="Avéola Odontologia — Página inicial no computador"></a></td><td width="27%"><a href="projetos/aveola/README.md"><img src="projetos/aveola/assets/mobile.png" width="100%" alt="Avéola Odontologia — Página inicial no celular"></a></td></tr></table>
 
-**Stack:** Astro 7.4.4 · TypeScript 5.9 · CSS  
-**Lighthouse Performance:** 100 desktop / 99 mobile
+**Tecnologias:** Astro 7.4.4 · TypeScript 5.9 · CSS  
+**Desempenho no Lighthouse:** 100 no computador / 99 no celular
 
 [Ver projeto e detalhes técnicos](projetos/aveola/README.md) · [Abrir site](https://aveola-odontologia.netlify.app/)
 
@@ -23,10 +23,10 @@ Organizar tratamentos e orientar o visitante até a solicitação de avaliação
 
 Apresentar o percurso de atendimento e tornar as opções de cuidado fáceis de consultar.
 
-<table><tr><td width="73%"><a href="projetos/notera/README.md"><img src="projetos/notera/assets/desktop.png" width="100%" alt="Nótera Odontologia — Página inicial desktop"></a></td><td width="27%"><a href="projetos/notera/README.md"><img src="projetos/notera/assets/mobile.png" width="100%" alt="Nótera Odontologia — Página inicial mobile"></a></td></tr></table>
+<table><tr><td width="73%"><a href="projetos/notera/README.md"><img src="projetos/notera/assets/desktop.png" width="100%" alt="Nótera Odontologia — Página inicial no computador"></a></td><td width="27%"><a href="projetos/notera/README.md"><img src="projetos/notera/assets/mobile.png" width="100%" alt="Nótera Odontologia — Página inicial no celular"></a></td></tr></table>
 
-**Stack:** Astro 7.4.4 · TypeScript 5.9 · CSS  
-**Lighthouse Performance:** 100 desktop / 98 mobile
+**Tecnologias:** Astro 7.4.4 · TypeScript 5.9 · CSS  
+**Desempenho no Lighthouse:** 100 no computador / 98 no celular
 
 [Ver projeto e detalhes técnicos](projetos/notera/README.md) · [Abrir site](https://notera-odontologia.netlify.app/)
 
@@ -34,10 +34,10 @@ Apresentar o percurso de atendimento e tornar as opções de cuidado fáceis de 
 
 Qualificar solicitações de orçamento antes do primeiro contato.
 
-<table><tr><td width="73%"><a href="projetos/aura/README.md"><img src="projetos/aura/assets/desktop.png" width="100%" alt="AURA — Apresentação de serviços desktop"></a></td><td width="27%"><a href="projetos/aura/README.md"><img src="projetos/aura/assets/mobile.png" width="100%" alt="AURA — Etapa de contato mobile"></a></td></tr></table>
+<table><tr><td width="73%"><a href="projetos/aura/README.md"><img src="projetos/aura/assets/desktop.png" width="100%" alt="AURA — Apresentação de serviços no computador"></a></td><td width="27%"><a href="projetos/aura/README.md"><img src="projetos/aura/assets/mobile.png" width="100%" alt="AURA — Etapa de contato no celular"></a></td></tr></table>
 
-**Stack:** Astro 7.4.12 · TypeScript 6.0 · CSS  
-**Lighthouse Performance:** 77 desktop / 77 mobile
+**Tecnologias:** Astro 7.4.12 · TypeScript 6.0 · CSS  
+**Desempenho no Lighthouse:** 77 no computador / 77 no celular
 
 [Ver projeto e detalhes técnicos](projetos/aura/README.md) · [Abrir site](https://gs-linq-aura-dj-demo.netlify.app/)
 
@@ -45,10 +45,10 @@ Qualificar solicitações de orçamento antes do primeiro contato.
 
 Orientar tutores e estruturar uma solicitação de atendimento veterinário.
 
-<table><tr><td width="73%"><a href="projetos/amora-vet/README.md"><img src="projetos/amora-vet/assets/desktop.png" width="100%" alt="Amora Vet — Apresentação por espécies desktop"></a></td><td width="27%"><a href="projetos/amora-vet/README.md"><img src="projetos/amora-vet/assets/mobile.png" width="100%" alt="Amora Vet — Solicitação de atendimento mobile"></a></td></tr></table>
+<table><tr><td width="73%"><a href="projetos/amora-vet/README.md"><img src="projetos/amora-vet/assets/desktop.png" width="100%" alt="Amora Vet — Apresentação por espécies no computador"></a></td><td width="27%"><a href="projetos/amora-vet/README.md"><img src="projetos/amora-vet/assets/mobile.png" width="100%" alt="Amora Vet — Solicitação de atendimento no celular"></a></td></tr></table>
 
-**Stack:** Astro 7.4.11 · TypeScript 5.9 · CSS  
-**Lighthouse Performance:** 74 desktop / 71 mobile
+**Tecnologias:** Astro 7.4.11 · TypeScript 5.9 · CSS  
+**Desempenho no Lighthouse:** 74 no computador / 71 no celular
 
 [Ver projeto e detalhes técnicos](projetos/amora-vet/README.md) · [Abrir site](https://amoravet.pages.dev/)
 
@@ -56,10 +56,10 @@ Orientar tutores e estruturar uma solicitação de atendimento veterinário.
 
 Permitir descoberta de produtos e montagem de pedidos antes da conversa com a loja.
 
-<table><tr><td width="73%"><a href="projetos/eixo/README.md"><img src="projetos/eixo/assets/desktop.png" width="100%" alt="EIXO — Catálogo desktop"></a></td><td width="27%"><a href="projetos/eixo/README.md"><img src="projetos/eixo/assets/mobile.png" width="100%" alt="EIXO — Carrinho mobile"></a></td></tr></table>
+<table><tr><td width="73%"><a href="projetos/eixo/README.md"><img src="projetos/eixo/assets/desktop.png" width="100%" alt="EIXO — Catálogo no computador"></a></td><td width="27%"><a href="projetos/eixo/README.md"><img src="projetos/eixo/assets/mobile.png" width="100%" alt="EIXO — Carrinho no celular"></a></td></tr></table>
 
-**Stack:** Astro 7.4.10 · TypeScript 5.9 · CSS · Canvas  
-**Lighthouse Performance:** 99 desktop / 97 mobile
+**Tecnologias:** Astro 7.4.10 · TypeScript 5.9 · CSS · Canvas  
+**Desempenho no Lighthouse:** 99 no computador / 97 no celular
 
 [Ver projeto e detalhes técnicos](projetos/eixo/README.md) · [Abrir site](https://eixo-gslinq.netlify.app/)
 
@@ -67,10 +67,10 @@ Permitir descoberta de produtos e montagem de pedidos antes da conversa com a lo
 
 Apresentar um cardápio artesanal e simular a composição de um pedido.
 
-<table><tr><td width="73%"><a href="projetos/lume/README.md"><img src="projetos/lume/assets/desktop.png" width="100%" alt="Lume Premium — Especialidades desktop"></a></td><td width="27%"><a href="projetos/lume/README.md"><img src="projetos/lume/assets/mobile.png" width="100%" alt="Lume Premium — Seleção mobile"></a></td></tr></table>
+<table><tr><td width="73%"><a href="projetos/lume/README.md"><img src="projetos/lume/assets/desktop.png" width="100%" alt="Lume Premium — Especialidades no computador"></a></td><td width="27%"><a href="projetos/lume/README.md"><img src="projetos/lume/assets/mobile.png" width="100%" alt="Lume Premium — Seleção no celular"></a></td></tr></table>
 
-**Stack:** HTML · CSS · JavaScript  
-**Lighthouse Performance:** 100 desktop / 93 mobile
+**Tecnologias:** HTML · CSS · JavaScript  
+**Desempenho no Lighthouse:** 100 no computador / 93 no celular
 
 [Ver projeto e detalhes técnicos](projetos/lume/README.md) · [Abrir site](https://gs-linq-lume-premium.netlify.app/)
 
@@ -89,4 +89,4 @@ Os sites operam como demonstrações. Não realizam pagamentos, reservas ou pedi
 
 ---
 
-Desenvolvido por [Guilherme Sampaio](https://github.com/gsampaio-dev) · G&S Linq
+Desenvolvido por [Guilherme Sampaio](https://github.com/gsampaio-dev)
